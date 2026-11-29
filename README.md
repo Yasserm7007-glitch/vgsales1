@@ -3,7 +3,7 @@
 
 Try the interactive dashboard here:
 
-👉 https://ppkk.streamlit.app/
+👉 https://vgsales1-zpes4gaftgkfe8jbvvppkk.streamlit.app
 
 The dashboard provides interactive filters, sales trends, platform comparisons, regional insights, and data exploration.
 
