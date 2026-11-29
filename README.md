@@ -1,4 +1,11 @@
 # Video Game Sales Analysis
+## 🚀 Live Dashboard
+
+Try the interactive dashboard here:
+
+👉 https://ppkk.streamlit.app/
+
+The dashboard provides interactive filters, sales trends, platform comparisons, regional insights, and data exploration.
 
 An interactive data analytics project exploring video game sales across release years, platforms, genres, publishers, and regions.
 
